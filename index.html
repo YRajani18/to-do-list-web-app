@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 🌊 Bubble Background -->
+  <div class="bubbles">
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <!-- 📌 Centering Wrapper -->
+  <div class="app-container">
+    <div class="container">
+      <div class="header">
+        <h1>📝 My To-Do List</h1>
+        <button id="themeToggle">🌙</button>
+      </div>
+
+      <div class="input-group">
+        <input type="text" id="taskInput" placeholder="Add a new task...">
+        <button onclick="addTask()">➕</button>
+      </div>
+
+      <!-- 🔎 Search bar -->
+      <input type="text" id="searchInput" placeholder="Search tasks...">
+
+      <!-- 📌 Filter dropdown -->
+      <select id="filterSelect">
+          <option value="all">All</option>
+          <option value="completed">Completed</option>
+          <option value="pending">Pending</option>
+      </select>
+
+      <!-- ✅ Task Counter -->
+      <div id="taskCounter">
+          <span id="completedCount">0 Completed</span> • 
+          <span id="pendingCount">0 Pending</span>
+      </div>
+
+      <ul id="taskList"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
