@@ -31,3 +31,4 @@ Manage your daily tasks with features like **task filtering**, **dark/light mode
 1. Clone the repository:
    ```bash
    git clone https://github.com/YRajani18/to-do-list-web-app
+   cd to-do-list-web-app
